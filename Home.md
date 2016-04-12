@@ -11,7 +11,7 @@ Les étudiants d'Epitech Marseille ont bénéficiés d'un encadrement et d'un su
 
 ### AXYN
 
-AXYN Robotique est une startup spécialisée dans la robotique dont l'objectif est la conception de robots d'aide aux personnes à mobilité réduite. Dans le cadre du projet, AXYN a fourni la base du robot Ubyx ainsi qu'une formation sur son architecture matérielle et les notions de contrôleur PID et de filtre de Kalman.
+AXYN Robotique est une startup spécialisée dans la robotique dont l'objectif est la conception de robots d'aide aux personnes à mobilité réduite. Dans le cadre du projet, AXYN a fourni la base du robot Ubyx, une formation sur son architecture matérielle ainsi que des explications sur les notions de contrôleur PID et de filtre de Kalman.
 
 ### PIXMAP
 
