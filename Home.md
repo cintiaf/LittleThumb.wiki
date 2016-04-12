@@ -1,6 +1,6 @@
 # Welcome to the LittleThumb wiki!
 
-LittleThumb est un projet ambitieux et innovant initié par l'entreprise SmarDTV ainsi que ses collaborateurs AXYN, PixMap et Epitech. Il s'agit de développer une application mobile permettant le pilotage d'un robot de téléprésence. Il doit également, sans interaction avec un utilisateur, pouvoir retourner à sa position de départ ou à sa base de chargement de manière autonome (en mode "patrouille").
+LittleThumb est un projet ambitieux et innovant initié par l'entreprise SmarDTV ainsi que ses collaborateurs AXYN, PIXMAP et Epitech. Il s'agit de développer une application mobile permettant le pilotage d'un robot de téléprésence. Il doit également, sans interaction avec un utilisateur, pouvoir retourner à sa position de départ ou à sa base de chargement de manière autonome (en mode "patrouille").
 
 ## Les partenaires
 
@@ -15,7 +15,7 @@ AXYN Robotique est une startup spécialisée dans la robotique dont l'objectif e
 
 ### PIXMAP
 
-PIXMAP est une société qui propose une technique portable pour scanner en 3D, en temps réel et de façon photoréaliste, des environnements d’intérieur. Les applications sont nombreuses et touchent des marchés aussi différents que l’immobilier, la robotique, les jeux vidéos et l'ingénierie. PIXMAP a abordés les concepts de robotique mobile, de navigation et fourni une formation sur le middleware ROS et leur SDK PIXMAP.
+PIXMAP est une société qui propose une technique portable pour scanner un environnement en 3D, en temps réel et de façon photoréaliste. Les applications sont nombreuses et touchent des marchés aussi différents que l’immobilier, la robotique, les jeux vidéos et l'ingénierie. PIXMAP a abordés les concepts de robotique mobile, de navigation et fourni une formation sur le middleware ROS et leur SDK PIXMAP.
 
 ### Epitech
 
