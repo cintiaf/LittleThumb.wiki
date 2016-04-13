@@ -4,8 +4,7 @@ LittleThumb est un projet ambitieux et innovant initié par l'entreprise SmarDTV
 
 ## Les partenaires
 
-### SmarDTV
-`center`![SmarDTV_logo](http://www.coolmedia.it/wp-content/uploads/2014/08/logo_SMARDTV-300x50.png)`/center`
+![SmarDTV_logo](http://www.coolmedia.it/wp-content/uploads/2014/08/logo_SMARDTV-300x50.png)
 
 SmarDTV est à l'initiative du projet. Il s'agit d'un leadeur international dans les technologies de télévision payante. Membre fondateur du CI Plus Forum, SmarDTV conçoit et fabrique des modules hautement sécurisés et interchangeables qui offrent une alternative attrayante aux décodeurs pour accéder à la télévision payante.
 Les étudiants d'Epitech Marseille ont bénéficiés d'un encadrement et d'un suivi de trois référents de SmarDTV ainsi que de leurs connaissances techniques et logistiques. SmarDTV a notamment fourni la tablette TANGO et une formation sur son SDK.
