@@ -20,3 +20,26 @@ PIXMAP est une société qui propose une technique portable pour scanner un envi
 ### Epitech
 
 Epitech est une école informatique qui forme en 5 ans des experts du secteur. Elle permet aux étudiants de transformer une passion en expertise via une pédagogie innovante, organisée par projets. Dans le cadre du projet, 5 étudiants de 3e année ont apportés leur connaissances techniques au développement des différents applications. 
+
+## Le projet
+
+Le projet se dénomme Little Thumb en référence au conte de Charles Perrault, le petit poucet, qui raconte l’histoire de sept enfants qui retrouvent leur chemin après avoir été abandonnés dans la forêt grâce à la prévoyance du plus jeune frère qui balisa la route à l’aide de cailloux.
+ 
+Cette histoire est transposée aux robots de télé-présence afin de leur permettre de retrouver leur chemin jusqu’à leur station d’accueil après que l’utilisateur ait fini de s’en servir.
+
+### Description
+
+Un robot de télé-présence est utilisé pour interagir à distance dans un environnement donné. La personne qui prend le contrôle du robot doit savoir où il se trouve dans cet environnement afin de pouvoir s’y déplacer. Lorsque la tâche est terminée, la personne se déconnecte et le robot reste à l’emplacement sans avoir de capacité de navigation pour retourner à sa base de recharge. En conséquence, la personne suivante prend le contrôle d’un robot qui est à la fois à un emplacement indéterminé et avec un niveau intermédiaire de charge de ses batteries.
+
+La solution développée lors de ce projet vise à exploiter la capacité de la tablette Google Tango afin de réaliser en temps réel une cartographie tridimensionnelle de l’environnement parcouru lors de l’utilisation du robot afin de lui permettre de refaire le parcours inverse lors de la déconnexion de la session de l’utilisateur. Grace à cette analyse de l’environnement, le robot sera à la fois capable de :
+    • Cartographier très précisément et sans aucun moyen de géolocalisation le parcours pour le réaliser en sens inverse
+    • Adapter son parcours de retour en fonction des obstacles placés entre temps. Grace à l’analyse temps réel, le robot devra adapter le parcours pour contourner l’obstacle.
+    • Enfin, grâce à l’analyse permanente de l’environnement, la solution sera en mesure de faire une représentation tridimensionnelle de tout l’espace dans lequel le robot est amené à évoluer au fur et à mesure de ses déplacements. Il sera ainsi capable de construire un modèle 3D de tout l’espace et de le mettre à jour au cours du temps.
+
+## Moyens mis en oeuvre
+
+Le projet est initialement prévu pour mettre en œuvre un prototype développé par un consortium d’entreprises réunies autour de Google. Ce projet s’appelle TANGO. Il consiste à exploiter un nouvel ensemble de capteurs directement intégrés dans une tablette ou un smart phone pour scanner l’environnement proche afin d’exploiter les données 3D en temps réel. SmarDTV met à disposition du projet l’environnement de développement.
+
+Le projet utilise également la plateforme robotisée de téléprésence UBYX sur laquelle la tablette TANGO prend la place de la tablette Android initialement utilisée. 
+
+Enfin, le projet met en œuvre le framework Pixmap qui exploite un brevet issu de l’université de Sophia et du CNRS permettant de localiser, cartographier et d’orienter le robot dans un environnement indéterminé.  
