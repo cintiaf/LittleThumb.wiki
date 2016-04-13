@@ -10,7 +10,7 @@ SmarDTV est à l'initiative du projet. Il s'agit d'un leadeur international dans
 Les étudiants d'Epitech Marseille ont bénéficiés d'un encadrement et d'un suivi de trois référents de SmarDTV ainsi que de leurs connaissances techniques et logistiques. SmarDTV a notamment fourni la tablette TANGO et une formation sur son SDK.
 
 ### AXYN
-![Axyn_logo](http://www.axyn.fr/wp-content/uploads/2014/12/Axyn-robotique_logo_principal_transparent.png)
+![Axyn_logo](https://pbs.twimg.com/media/Ces_B_8VAAAE4TC.jpg)
 
 AXYN Robotique est une startup spécialisée dans la robotique dont l'objectif est la conception de robots d'aide aux personnes à mobilité réduite. Dans le cadre du projet, AXYN a fourni la base du robot Ubyx, une formation sur son architecture matérielle ainsi que des explications sur les notions de contrôleur PID et de filtre de Kalman.
 
