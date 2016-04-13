@@ -21,6 +21,7 @@ AXYN Robotique est une startup spécialisée dans la robotique dont l'objectif e
 PIXMAP est une société qui propose une technique portable pour scanner un environnement en 3D, en temps réel et de façon photoréaliste. Les applications sont nombreuses et touchent des marchés aussi différents que l’immobilier, la robotique, les jeux vidéos et l'ingénierie. PIXMAP a abordés les concepts de robotique mobile, de navigation et fourni une formation sur le middleware ROS et leur SDK PIXMAP.
 
 ### Epitech
+![Epitech_logo](https://diplomeo-static.com/data/school/logo/300x120/7585.png)
 
 Epitech est une école informatique qui forme en 5 ans des experts du secteur. Elle permet aux étudiants de transformer une passion en expertise via une pédagogie innovante, organisée par projets. Dans le cadre du projet, 5 étudiants de 3e année ont apportés leur connaissances techniques au développement des différents applications. 
 
