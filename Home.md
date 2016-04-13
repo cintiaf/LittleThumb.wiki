@@ -15,6 +15,7 @@ Les étudiants d'Epitech Marseille ont bénéficiés d'un encadrement et d'un su
 AXYN Robotique est une startup spécialisée dans la robotique dont l'objectif est la conception de robots d'aide aux personnes à mobilité réduite. Dans le cadre du projet, AXYN a fourni la base du robot Ubyx, une formation sur son architecture matérielle ainsi que des explications sur les notions de contrôleur PID et de filtre de Kalman.
 
 ### PIXMAP
+![Pixmap_logo](http://www.pixmap3d.com/wp-content/uploads/2015/08/logo-pixmap-3d.png)
 
 PIXMAP est une société qui propose une technique portable pour scanner un environnement en 3D, en temps réel et de façon photoréaliste. Les applications sont nombreuses et touchent des marchés aussi différents que l’immobilier, la robotique, les jeux vidéos et l'ingénierie. PIXMAP a abordés les concepts de robotique mobile, de navigation et fourni une formation sur le middleware ROS et leur SDK PIXMAP.
 
